@@ -1,0 +1,15 @@
+{
+  "name": "campusverse",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CampusVerse - Anonymous Campus Chat Platform (Free Tier: Supabase + Vercel)",
+  "scripts": {
+    "setup": "cd frontend && npm install",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
