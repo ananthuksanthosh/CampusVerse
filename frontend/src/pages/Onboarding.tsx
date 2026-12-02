@@ -6,9 +6,22 @@ import { Button } from '@/components/Button';
 import { Input } from '@/components/Input';
 
 const DEPARTMENTS = [
-  'Computer Science', 'Computer Applications', 'Electronics', 'Electrical',
-  'Mechanical', 'Civil', 'Commerce', 'Management', 'Mathematics',
-  'Physics', 'Chemistry', 'Other',
+  'BBA',
+  'BCA',
+  'BSc Mathematics',
+  'BA Applied Economics',
+  'BSc Psychology',
+  'BCom',
+  'BCom Fintech & AI',
+  'Integrated MSc Physics',
+  'BSW',
+  'BA English',
+  'MCA',
+  'MHTM',
+  'MCom',
+  'MBA',
+  'MSW',
+  'MCMS',
 ];
 
 const YEARS = ['First Year', 'Second Year', 'Third Year', 'Fourth Year', 'Postgraduate'];
