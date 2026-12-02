@@ -17,6 +17,7 @@ import { Announcements } from '@/pages/Announcements';
 import { Settings } from '@/pages/Settings';
 import { PrivateMessages } from '@/pages/PrivateMessages';
 import { AdminDashboard } from '@/pages/AdminDashboard';
+import { CampusAccessGate } from '@/components/CampusAccessGate';
 
 function ProtectedRoute({
   children,
@@ -50,7 +51,8 @@ function App() {
   return (
     <AuthProvider>
       <RealtimeProvider>
-        <BrowserRouter>
+        <CampusAccessGate>
+          <BrowserRouter>
           <Routes>
             <Route path="/" element={<Landing />} />
             <Route path="/onboarding" element={<Onboarding />} />
@@ -84,6 +86,7 @@ function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </BrowserRouter>
+        </CampusAccessGate>
       </RealtimeProvider>
     </AuthProvider>
   );
