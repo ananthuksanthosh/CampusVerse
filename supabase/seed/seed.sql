@@ -27,19 +27,25 @@ on conflict (name) do nothing;
 -- Departments
 -- ============================================================================
 
+delete from departments;
+
 insert into departments (name, code) values
-  ('Computer Science', 'CSE'),
-  ('Computer Applications', 'BCA'),
-  ('Electronics', 'ECE'),
-  ('Electrical', 'EEE'),
-  ('Mechanical', 'ME'),
-  ('Civil', 'CE'),
-  ('Commerce', 'COM'),
-  ('Management', 'MGT'),
-  ('Mathematics', 'MATH'),
-  ('Physics', 'PHY'),
-  ('Chemistry', 'CHEM'),
-  ('Other', 'OTH')
+  ('BBA', 'BBA'),
+  ('BCA', 'BCA'),
+  ('BSc Mathematics', 'BSC_MATH'),
+  ('BA Applied Economics', 'BA_ECON'),
+  ('BSc Psychology', 'BSC_PSY'),
+  ('BCom', 'BCOM'),
+  ('BCom Fintech & AI', 'BCOM_FAI'),
+  ('Integrated MSc Physics', 'MSC_PHY'),
+  ('BSW', 'BSW'),
+  ('BA English', 'BA_ENG'),
+  ('MCA', 'MCA'),
+  ('MHTM', 'MHTM'),
+  ('MCom', 'MCOM'),
+  ('MBA', 'MBA'),
+  ('MSW', 'MSW'),
+  ('MCMS', 'MCMS')
 on conflict (name) do nothing;
 
 -- ============================================================================
